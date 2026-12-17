@@ -1,0 +1,9 @@
+{
+  "id": "HF-04",
+  "slug": "jib_crane_slewing",
+  "title": "Slewing Bearing of a Pillar Jib Crane",
+  "group": "hoisting_conveying",
+  "difficulty": "medium",
+  "summary": "Pillar jib crane with 3 m reach: a welded jib (vertical slewing tube and horizontal I-beam arm) slews by hand through 360° about a pillar head pin bolted onto the top of a pillar that stands on a foundation. The jib turns on two bearing locations on the pin, 500 mm apart: the upper one carries the vertical forces in both directions and radial force, the lower one radial force only; the tipping moment of the load reaches them as a radial couple. Load cases: 10 kN at the arm end with 3 kN jib weight, and 2 kN uplift at the arm end - the jib must not lift off. Bearings rated statically (s0 >= 2), greased and covered. The bearings are the agent's choice.",
+  "version": "1.0"
+}

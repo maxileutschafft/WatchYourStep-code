@@ -1,0 +1,9 @@
+{
+  "id": "TD-01",
+  "slug": "toothed_belt_drive",
+  "title": "Toothed Belt Drive of a Fan",
+  "group": "traction_drives",
+  "difficulty": "medium",
+  "summary": "Synchronous belt drive of a centrifugal fan: a 3 kW flange motor (IEC 100L B5, 1440 1/min, one simplified body) on a motor bracket drives, through an HTD 8M toothed belt 30 mm wide, the overhung pulley of a driven shaft that turns at 960 1/min on two rolling bearings in a cast bearing block; bracket and block are bolted to a common base plate. Pulleys z 36 / 54 and a toothed idler z 40 are given; the agent chooses the center distance (380 ... 420 mm) and the belt from stock lengths 1120 / 1200 / 1280 mm so that the closed belt band, modeled at its pitch length, fits around the pulleys and the idler. Functions: an idler on its own bearings on an adjustable, lockable tensioner arm (path range -36 / +12 mm from the running position), the pulleys aligned in the belt plane with parallel axes, flanges on one pulley, both exits of the bearing block sealed; bearing life 40 000 h with a 521 N belt pull. Bearings, shaft-hub connections and the tensioner design are the agent's choice.",
+  "version": "1.0"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "PM-01",
+  "slug": "twin_shaft_shredder",
+  "title": "Twin-Shaft Shredder",
+  "group": "process_machines",
+  "difficulty": "complex",
+  "summary": "Twin-shaft shredder for plastic and wood waste (7.5 kW, 25 1/min): two parallel hexagon shafts 215 mm apart, each with a stack of ten hooked cutter discs (Ø260 x 20 mm) alternating with ten spacer rings (Ø160 x 21 mm); the stacks interleave with 0.5 mm axial running clearance per side and 5 mm radial clearance. A spur synchronizing pair (z = 39 / 47, m = 5) at -X drives the second shaft in the opposite sense and slower; the geared motor (not modelled) drives the first shaft at +X through a flexible coupling. Bearings in cast housings bolted to the two side plates, stacks clamped axially, a comb per shaft, cast synchronizing housing with oil bath.",
+  "version": "1.0"
+}

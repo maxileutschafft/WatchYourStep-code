@@ -1,0 +1,8 @@
+# base_medium at effort high.
+description = "Python harness with the role and research line, effort high"
+
+[prompt]
+prepend = "harness/role_research"
+
+[model]
+effort = "high"

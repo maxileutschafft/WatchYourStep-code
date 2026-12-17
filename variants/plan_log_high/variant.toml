@@ -1,0 +1,13 @@
+# checklist_tools_high plus a construction plan written before modeling and a
+# log of every check: expectation before the check, result right after it
+# (prompts/harness/plan_log/plan_log.md; asked for only, never enforced).
+description = "checklist_tools_high plus construction plan and check log"
+
+tools = ["contacts", "move_test", "removal_directions", "tool_access", "interference", "measure"]
+
+[prompt]
+prepend    = "harness/role_research"
+after_task = ["harness/design_checks", "harness/plan_log/plan_log"]
+
+[model]
+effort = "high"

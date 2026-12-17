@@ -1,0 +1,7 @@
+<!--
+Tool description of view (bench/construction/mcp_server.py, geoquery/render.py).
+The argument names it mentions are fixed by the code - rewording is free,
+renaming is not.
+-->
+
+Draw the assembly in a STEP file of your workspace and look at it. file: the STEP file (default handin/assembly.step, your hand-in). Each call is a fresh picture; give the camera in full. orientation: iso (from +X, -Y, +Z), iso_back, iso_below, front (from -Y), back (from +Y), right (from +X), left (from -X), top, bottom. Or azimuth/elevation in degrees: the direction you look FROM (azimuth 0 = from +X, 90 = from +Y; elevation 90 = from above). The picture is a parallel projection framing the parts shown; zoom: 2 = twice as close; look_at: [x, y, z] mm to centre on. parts: draw only these parts; ghost: draw these see-through; xray: every part see-through. section: cut the model open - "x=50" removes everything with x > 50 ("-x=50": x < 50), or {"point": [x, y, z], "normal": [nx, ny, nz]} removes the side the normal points to; the cut faces are solid, and without an orientation you look at the cut. labels: write the part names on the parts. Parts are named as in the file or by the position number their names start with ("3" = 3 and its instances 3.1, 3.2 ...). Every part has its own colour; the origin axes are drawn (X red, Y green, Z blue). Returns the picture, its scale in mm per pixel and the parts drawn.

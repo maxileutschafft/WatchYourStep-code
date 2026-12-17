@@ -1,0 +1,9 @@
+{
+  "id": "HF-05",
+  "slug": "hand_winch_ratchet",
+  "title": "Hand Rope Winch with Ratchet",
+  "group": "hoisting_conveying",
+  "difficulty": "medium",
+  "summary": "Hand rope winch: two bolted steel side frames carry a crank shaft with an integral spur pinion and a drum shaft with the gear and a welded rope drum (barrel Ø160). Rope pull 5 kN, crank radius 300 mm, hand force at most 200 N (spur stage z 17/137, m 2.5, given). A ratchet wheel on the crank shaft and a spring-loaded pawl on a pin in a side frame hold the load by form fit when the crank is released; the pawl can be lifted by hand. Load cases hoisting and holding; rolling or plain bearings are the agent's choice, rolling bearings rated statically (s0 >= 2).",
+  "version": "1.0"
+}

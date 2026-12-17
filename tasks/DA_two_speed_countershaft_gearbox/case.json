@@ -1,0 +1,9 @@
+{
+  "id": "DA-13",
+  "slug": "two_speed_countershaft_gearbox",
+  "title": "Two-Speed Countershaft Gearbox",
+  "group": "drive_assemblies",
+  "difficulty": "complex",
+  "summary": "Two-speed shift gearbox of a machine-tool main drive (11 kW, 1500 1/min, i1 = 3.21, i2 = 1.25): a constant-mesh helical pair drives a countershaft whose pinions mesh with two idler gears on needle bearings on the output shaft, coaxial with the input shaft, which is piloted in it. A sliding dog sleeve on a splined hub, moved by a shift fork on a detented shift rod, selects 1st, neutral or 2nd.",
+  "version": "1.0"
+}

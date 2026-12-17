@@ -1,0 +1,16 @@
+# The `run` environment of the pure Python harness (user, 2026-11-04): the
+# agent builds the assembly with build123d and checks it with the analysis
+# packages. build123d 0.12 runs on OpenCascade 7.9.3, the kernel of the
+# validator and the parts catalogue (.venv cadquery-ocp 7.9.3.1.1), so the
+# hand-in's STEP is written and read by the same kernel. Resolved to exact pins
+# in requirements.lock (uv pip compile); never changed in place.
+build123d==0.12.0
+cadquery-ocp-novtk==7.9.3.1.1
+numpy
+scipy
+pint
+sympy
+networkx
+shapely
+trimesh
+manifold3d

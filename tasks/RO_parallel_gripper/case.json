@@ -1,0 +1,9 @@
+{
+  "id": "RO-01",
+  "slug": "parallel_gripper",
+  "title": "Electric Parallel Gripper",
+  "group": "robotics",
+  "difficulty": "medium",
+  "summary": "Self-centering two-jaw parallel gripper for a robot flange (ISO 9409-1-50-4-M6 pattern), electrically driven: a servo gearmotor (not modelled) turns a pinion shaft on the gripper axis through a bellows coupling; the integral pinion (z = 20, m = 1.25) meshes with two racks on opposite sides, each fastened to one base jaw, so both jaws move symmetrically, 20 mm stroke each. Gripping force 600 N with the gripping point 60 mm above the jaws plus lateral and axial finger loads; peak motor torque 12 Nm. The jaw guides (no linear guides in the catalog), end stops at both stroke ends and the pinion bearings (locating/floating, s0 >= 2) are the agent's design.",
+  "version": "1.0"
+}

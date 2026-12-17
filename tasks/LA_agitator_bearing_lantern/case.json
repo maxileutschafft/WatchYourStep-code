@@ -1,0 +1,9 @@
+{
+  "id": "LA-06",
+  "slug": "agitator_bearing_lantern",
+  "title": "Agitator Shaft with Bearing Lantern",
+  "group": "bearing_arrangements",
+  "difficulty": "complex",
+  "summary": "Vertical agitator shaft in a cast bearing lantern bolted with its lower flange (EN 1092-1 DN 150 PN 10) onto a vessel nozzle: two bearing locations at least 300 mm apart in the lantern, coupling hub on the upper shaft end (400 Nm at 150 1/min), the impeller (not modelled) on the lower end 900 mm below the flange face. Two load cases: down thrust 5 kN and up thrust 3 kN, each with a radial impeller force of 1.5 kN; L_h10 = 30 000 h. The shaft held axially in both directions, both shaft exits sealed (the lower one towards the vessel), upper and lower bearing covers. Bearing types, sizes and the arrangement are the agent's choice.",
+  "version": "1.0"
+}

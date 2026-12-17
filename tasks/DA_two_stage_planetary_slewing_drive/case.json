@@ -1,0 +1,9 @@
+{
+  "id": "DA-11",
+  "slug": "two_stage_planetary_slewing_drive",
+  "title": "Two-Stage Planetary Slewing Drive",
+  "group": "drive_assemblies",
+  "difficulty": "complex",
+  "summary": "Two-stage planetary slewing drive, i = 28.53, output torque 4000 Nm at 15 1/min: input shaft with integral sun, stage-1 carrier splined to the sun shaft of stage 2, stage-2 carrier integral with the output shaft. The output shaft runs on a tapered roller pair in O arrangement and carries an overhung pinion loaded by the slewing-ring mesh force. Flange-mounted near the output, oil-lubricated; bearings, pins, housing split and seals are the agent's design.",
+  "version": "1.0"
+}

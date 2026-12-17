@@ -1,0 +1,35 @@
+series,l,sources,status,checked_against,notes
+key,6,ky-004;ky-001,verified,kyv-001,Also compared with kyv-004.
+key,8,ky-004;ky-001,verified,kyv-001,Also compared with kyv-004.
+key,10,ky-004;ky-001,verified,kyv-001,Also compared with kyv-004.
+key,12,ky-004;ky-001,verified,kyv-001,Also compared with kyv-004.
+key,14,ky-004;ky-001,verified,kyv-001,Also compared with kyv-004.
+key,16,ky-004;ky-001,verified,kyv-001,Also compared with kyv-004.
+key,18,ky-004;ky-001,verified,kyv-001,Also compared with kyv-004.
+key,20,ky-004;ky-001,verified,kyv-001,Also compared with kyv-004.
+key,22,ky-004;ky-001,verified,kyv-001,Also compared with kyv-004.
+key,25,ky-004;ky-001,verified,kyv-001,Also compared with kyv-004.
+key,28,ky-004;ky-001,verified,kyv-001,Also compared with kyv-004.
+key,32,ky-004;ky-001,verified,kyv-001,Also compared with kyv-004.
+key,36,ky-004;ky-001,verified,kyv-001,Also compared with kyv-004.
+key,40,ky-004;ky-001,verified,kyv-001,Also compared with kyv-004.
+key,45,ky-004;ky-001,verified,kyv-001,Also compared with kyv-004.
+key,50,ky-004;ky-001,verified,kyv-001,Also compared with kyv-004.
+key,56,ky-004;ky-001,verified,kyv-001,Also compared with kyv-004.
+key,63,ky-004;ky-001,verified,kyv-001,Also compared with kyv-004.
+key,70,ky-004;ky-001,verified,kyv-001,Also compared with kyv-004.
+key,80,ky-004;ky-001,verified,kyv-001,Also compared with kyv-004.
+key,90,ky-004;ky-001,verified,kyv-001,Also compared with kyv-004.
+key,100,ky-004;ky-001,verified,kyv-001,Also compared with kyv-004.
+key,110,ky-004;ky-001,verified,kyv-001,Also compared with kyv-004.
+key,125,ky-004;ky-001,verified,kyv-001,Also compared with kyv-004.
+key,140,ky-004;ky-001,verified,kyv-001,
+key,160,ky-004;ky-001,verified,kyv-001,
+key,180,ky-004;ky-001,verified,kyv-001,
+key,200,ky-004;ky-001,verified,kyv-001,
+key,220,ky-004;ky-001,verified,kyv-001,
+key,250,ky-004;ky-001,verified,kyv-001,
+key,280,ky-004;ky-001,verified,kyv-001,
+key,320,ky-001;ky-004,verified,kyv-001,"320/360 as Wernecke l max (28x16, 32x18) and Baouch/antriebstechnik series; the 1968 DIN mass table (ky-004) prints 315/355 here. Verifier: mbo shop (kyv-001) has pages for 320 and 360 (28x16x320, 32x18x360, also dealer kyv-007) and none for 315/355. Also compared with kyv-007."
+key,360,ky-001;ky-004,verified,kyv-001,"320/360 as Wernecke l max (28x16, 32x18) and Baouch/antriebstechnik series; the 1968 DIN mass table (ky-004) prints 315/355 here. Verifier: mbo shop (kyv-001) has pages for 320 and 360 (28x16x320, 32x18x360, also dealer kyv-007) and none for 315/355"
+key,400,ky-004;ky-001,verified,kyv-001,

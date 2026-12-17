@@ -1,0 +1,10 @@
+# The Python harness (2026-11-04) with the role and research line before the
+# primer, effort medium. One of the six variants of the study set (user,
+# 2026-11-04); the role and research line is part of every variant.
+description = "Python harness with the role and research line, effort medium"
+
+[prompt]
+prepend = "harness/role_research"
+
+[model]
+effort = "medium"

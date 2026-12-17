@@ -1,0 +1,9 @@
+{
+  "id": "DA-06",
+  "slug": "coaxial_helical_gearbox",
+  "title": "Coaxial Helical Gearbox",
+  "group": "drive_assemblies",
+  "difficulty": "medium",
+  "summary": "Two-stage coaxial (reverted) helical gearbox, 7.5 kW, i = 16.235: input and output shaft on one axis, intermediate shaft beside them, both stages on the same centre distance a = 114.916 mm (m_n 2 and 3, beta 15 deg). The inner end of the input shaft runs in a pilot bearing inside the output shaft (nested bearing, both rings rotating). Cast foot-mounted housing, dip-lubricated; bearings, shafts, walls and seals are the agent's design.",
+  "version": "1.0"
+}

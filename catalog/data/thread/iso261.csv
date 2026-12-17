@@ -1,0 +1,278 @@
+designation,d_nominal,P_pitch,coarse,sources,status,checked_against,notes
+M3,3,0.5,1,scv-003;sc-001;sc-010,verified,sc-001,"Reyher lists this pitch as the coarse pitch (scv-003, p.224); second source sc-001 agrees. pitch from Bossard (ISO 262 selection series, 1st choice); same in sc-010"
+M3x0.35,3,0.35,0,scv-003;sc-011,verified,sc-011,"Added from Reyher table 6 (scv-003, p.224) (in brackets = second choice); Engineering ToolBox sc-011 lists it too."
+M3.5,3.5,0.6,1,scv-003;sc-001;sc-010,verified,sc-001,"Reyher lists this pitch as the coarse pitch (scv-003, p.224); second source sc-001 agrees. pitch from Bossard (ISO 262 selection series, 2nd choice); same in sc-010"
+M3.5x0.35,3.5,0.35,0,scv-003;sc-011,verified,sc-011,"Added from Reyher table 6 (scv-003, p.224) (in brackets = second choice); Engineering ToolBox sc-011 lists it too."
+M4,4,0.7,1,scv-003;sc-001;sc-010,verified,sc-001,"Reyher lists this pitch as the coarse pitch (scv-003, p.224); second source sc-001 agrees. pitch from Bossard (ISO 262 selection series, 1st choice); same in sc-010"
+M4x0.5,4,0.5,0,scv-003;sc-011,verified,sc-011,"Added from Reyher table 6 (scv-003, p.224); Engineering ToolBox sc-011 lists it too."
+M5,5,0.8,1,scv-003;sc-001;sc-010,verified,sc-001,"Reyher lists this pitch as the coarse pitch (scv-003, p.224); second source sc-001 agrees. pitch from Bossard (ISO 262 selection series, 1st choice); same in sc-010"
+M5x0.5,5,0.5,0,scv-003;sc-011,verified,sc-011,"Added from Reyher table 6 (scv-003, p.224); Engineering ToolBox sc-011 lists it too."
+M6,6,1,1,scv-003;sc-001;sc-010,verified,sc-001,"Reyher lists this pitch as the coarse pitch (scv-003, p.224); second source sc-001 agrees. pitch from Bossard (ISO 262 selection series, 1st choice); same in sc-010"
+M6x0.75,6,0.75,0,scv-003;sc-011,verified,sc-011,"Added from Reyher table 6 (scv-003, p.224); Engineering ToolBox sc-011 lists it too."
+M6x0.5,6,0.5,0,scv-003,unverified,,"Added from Reyher table 6 (scv-003, p.224); not listed in sc-011 (Engineering ToolBox) or sc-010, Reyher only, so unverified."
+M7,7,1,1,sc-001;sc-010,unverified,,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). pitch from Bossard (ISO 262 selection series, 2nd choice); same in sc-010"
+M8,8,1.25,1,scv-003;sc-001;sc-010,verified,sc-001,"Reyher lists this pitch as the coarse pitch (scv-003, p.224); second source sc-001 agrees. pitch from Bossard (ISO 262 selection series, 1st choice); same in sc-010"
+M8x1,8,1,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M8x0.75,8,0.75,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M8x0.5,8,0.5,0,scv-003,unverified,,"Added from Reyher table 6 (scv-003, p.224); not listed in sc-011 (Engineering ToolBox) or sc-010, Reyher only, so unverified."
+M9x1.25,9,1.25,0,sc-010,unverified,,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M9x1,9,1,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M9x0.75,9,0.75,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M10,10,1.5,1,scv-003;sc-001;sc-010,verified,sc-001,"Reyher lists this pitch as the coarse pitch (scv-003, p.224); second source sc-001 agrees. pitch from Bossard (ISO 262 selection series, 1st choice); same in sc-010"
+M10x1.25,10,1.25,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M10x1,10,1,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M10x0.75,10,0.75,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M11x1.5,11,1.5,0,sc-010,unverified,,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M11x1,11,1,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M11x0.75,11,0.75,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M12,12,1.75,1,scv-003;sc-001;sc-010,verified,sc-001,"Reyher lists this pitch as the coarse pitch (scv-003, p.224); second source sc-001 agrees. pitch from Bossard (ISO 262 selection series, 1st choice); same in sc-010"
+M12x1.5,12,1.5,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M12x1.25,12,1.25,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M12x1,12,1,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M12x0.75,12,0.75,0,sc-010,disputed,,"DISPUTED: NOT in Reyher table 6 (scv-003 lists for M12: coarse 1.75, fine 1.5,1.25,1) and only one fallback source (sc-010) has it; also absent from sc-011. fine pitch"
+M14,14,2,1,scv-003;sc-001;sc-010,verified,sc-001,"Reyher lists this pitch as the coarse pitch (scv-003, p.224); second source sc-001 agrees. pitch from Bossard (ISO 262 selection series, 2nd choice); same in sc-010"
+M14x1.5,14,1.5,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M14x1.25,14,1.25,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch; pitch marked with an asterisk footnote in sc-010"
+M14x1,14,1,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M15x1.5,15,1.5,0,sc-010;sc-011,verified,sc-011,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M15x1,15,1,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M16,16,2,1,scv-003;sc-001;sc-010,verified,sc-001,"Reyher lists this pitch as the coarse pitch (scv-003, p.224); second source sc-001 agrees. pitch from Bossard (ISO 262 selection series, 1st choice); same in sc-010"
+M16x1.5,16,1.5,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M16x1,16,1,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M17x1.5,17,1.5,0,sc-010;sc-011,verified,sc-011,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M17x1,17,1,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M18,18,2.5,1,scv-003;sc-001;sc-010,verified,sc-001,"Reyher lists this pitch as the coarse pitch (scv-003, p.224); second source sc-001 agrees. pitch from Bossard (ISO 262 selection series, 2nd choice); same in sc-010"
+M18x2,18,2,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M18x1.5,18,1.5,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M18x1,18,1,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M20,20,2.5,1,scv-003;sc-001;sc-010,verified,sc-001,"Reyher lists this pitch as the coarse pitch (scv-003, p.224); second source sc-001 agrees. pitch from Bossard (ISO 262 selection series, 1st choice); same in sc-010"
+M20x2,20,2,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M20x1.5,20,1.5,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M20x1,20,1,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M22,22,2.5,1,scv-003;sc-001;sc-010,verified,sc-001,"Reyher lists this pitch as the coarse pitch (scv-003, p.224); second source sc-001 agrees. pitch from Bossard (ISO 262 selection series, 2nd choice); same in sc-010"
+M22x2,22,2,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M22x1.5,22,1.5,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M22x1,22,1,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M24,24,3,1,scv-003;sc-001;sc-010,verified,sc-001,"Reyher lists this pitch as the coarse pitch (scv-003, p.224); second source sc-001 agrees. pitch from Bossard (ISO 262 selection series, 1st choice); same in sc-010"
+M24x2,24,2,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M24x1.5,24,1.5,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M24x1,24,1,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M25x2,25,2,0,sc-010;sc-011,verified,sc-011,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M25x1.5,25,1.5,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M25x1,25,1,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M26x1.5,26,1.5,0,sc-010,unverified,,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M27,27,3,1,scv-003;sc-001;sc-010,verified,sc-001,"Reyher lists this pitch as the coarse pitch (scv-003, p.224); second source sc-001 agrees. pitch from Bossard (ISO 262 selection series, 2nd choice); same in sc-010"
+M27x2,27,2,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M27x1.5,27,1.5,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M27x1,27,1,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (in brackets = second choice) (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M28x2,28,2,0,sc-010;sc-011,verified,sc-011,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M28x1.5,28,1.5,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M28x1,28,1,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M30,30,3.5,1,scv-003;sc-001;sc-010,verified,sc-001,"Reyher lists this pitch as the coarse pitch (scv-003, p.224); second source sc-001 agrees. pitch from Bossard (ISO 262 selection series, 1st choice); same in sc-010"
+M30x3,30,3,0,sc-010;sc-011,unverified,,"NOT in Reyher table 6 (scv-003 lists for M30: coarse 3.5, fine 2,1.5,1); pitch kept from sc-010/sc-011 which agree, status unverified. fine pitch; pitch in parentheses in sc-010 (ISO 261: use only if unavoidable)"
+M30x2,30,2,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M30x1.5,30,1.5,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M30x1,30,1,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (in brackets = second choice) (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M32x2,32,2,0,sc-010;sc-011,verified,sc-011,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M32x1.5,32,1.5,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M33,33,3.5,1,scv-003;sc-001;sc-010,verified,sc-001,"Reyher lists this pitch as the coarse pitch (scv-003, p.224); second source sc-001 agrees. pitch from Bossard (ISO 262 selection series, 2nd choice); same in sc-010"
+M33x3,33,3,0,sc-010;sc-011,unverified,,"NOT in Reyher table 6 (scv-003 lists for M33: coarse 3.5, fine 2,1.5); pitch kept from sc-010/sc-011 which agree, status unverified. fine pitch; pitch in parentheses in sc-010 (ISO 261: use only if unavoidable)"
+M33x2,33,2,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M33x1.5,33,1.5,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M33x1,33,1,0,sc-010,disputed,,"DISPUTED: NOT in Reyher table 6 (scv-003 lists for M33: coarse 3.5, fine 2,1.5) and only one fallback source (sc-010) has it; also absent from sc-011. fine pitch"
+M35x1.5,35,1.5,0,sc-010;sc-011,verified,sc-011,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M36,36,4,1,scv-003;sc-001;sc-010,verified,sc-001,"Reyher lists this pitch as the coarse pitch (scv-003, p.224); second source sc-001 agrees. pitch from Bossard (ISO 262 selection series, 1st choice); same in sc-010"
+M36x3,36,3,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M36x2,36,2,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M36x1.5,36,1.5,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M38x1.5,38,1.5,0,sc-010,unverified,,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M39,39,4,1,scv-003;sc-001;sc-010,verified,sc-001,"Reyher lists this pitch as the coarse pitch (scv-003, p.224); second source sc-001 agrees. pitch from Bossard (ISO 262 selection series, 2nd choice); same in sc-010"
+M39x3,39,3,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M39x2,39,2,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M39x1.5,39,1.5,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M40x3,40,3,0,sc-010;sc-011,verified,sc-011,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M40x2,40,2,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M40x1.5,40,1.5,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M42,42,4.5,1,scv-003;sc-001;sc-010,verified,sc-001,"Reyher lists this pitch as the coarse pitch (scv-003, p.224); second source sc-001 agrees. pitch from Bossard (ISO 262 selection series, 1st choice); same in sc-010"
+M42x4,42,4,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (in brackets = second choice) (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M42x3,42,3,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M42x2,42,2,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M42x1.5,42,1.5,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M45,45,4.5,1,scv-003;sc-001;sc-010,verified,sc-001,"Reyher lists this pitch as the coarse pitch (scv-003, p.224); second source sc-001 agrees. pitch from Bossard (ISO 262 selection series, 2nd choice); same in sc-010"
+M45x4,45,4,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (in brackets = second choice) (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M45x3,45,3,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M45x2,45,2,0,sc-010;sc-011,unverified,,"NOT in Reyher table 6 (scv-003 lists for M45: coarse 4.5, fine 4,3,1.5); pitch kept from sc-010/sc-011 which agree, status unverified. fine pitch"
+M45x1.5,45,1.5,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M48,48,5,1,scv-003;sc-001;sc-010,verified,sc-001,"Reyher lists this pitch as the coarse pitch (scv-003, p.224); second source sc-001 agrees. pitch from Bossard (ISO 262 selection series, 1st choice); same in sc-010"
+M48x4,48,4,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (in brackets = second choice) (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M48x3,48,3,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M48x2,48,2,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M48x1.5,48,1.5,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M50x3,50,3,0,sc-010;sc-011,verified,sc-011,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M50x2,50,2,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M50x1.5,50,1.5,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M52,52,5,1,scv-003;sc-010,verified,sc-010,"Reyher lists this pitch as the coarse pitch (scv-003, p.224); second source sc-010 agrees. Bossard lists only up to M48; pitch from Reyher table 6 (sc-003) and sc-010"
+M52x4,52,4,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (in brackets = second choice) (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M52x3,52,3,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M52x2,52,2,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M52x1.5,52,1.5,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M55x4,55,4,0,sc-010;sc-011,verified,sc-011,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M55x3,55,3,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M55x2,55,2,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M55x1.5,55,1.5,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M56,56,5.5,1,scv-003;sc-010,verified,sc-010,"Reyher lists this pitch as the coarse pitch (scv-003, p.224); second source sc-010 agrees. Bossard lists only up to M48; pitch from Reyher table 6 (sc-003) and sc-010"
+M56x4,56,4,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M56x3,56,3,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M56x2,56,2,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M56x1.5,56,1.5,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M58x4,58,4,0,sc-010;sc-011,verified,sc-011,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M58x3,58,3,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M58x2,58,2,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M58x1.5,58,1.5,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M60,60,5.5,1,scv-003;sc-010,verified,sc-010,"Reyher lists this pitch as the coarse pitch (scv-003, p.224); second source sc-010 agrees. Bossard lists only up to M48; pitch from Reyher table 6 (sc-003) and sc-010"
+M60x4,60,4,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M60x3,60,3,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M60x2,60,2,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M60x1.5,60,1.5,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M62x4,62,4,0,sc-010;sc-011,verified,sc-011,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M62x3,62,3,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M62x2,62,2,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M62x1.5,62,1.5,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M64,64,6,1,scv-003;sc-010,verified,sc-010,"Reyher lists this pitch as the coarse pitch (scv-003, p.224); second source sc-010 agrees. Bossard lists only up to M48; pitch from Reyher table 6 (sc-003) and sc-010"
+M64x4,64,4,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M64x3,64,3,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M64x2,64,2,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M64x1.5,64,1.5,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (in brackets = second choice) (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M65x4,65,4,0,sc-010;sc-011,verified,sc-011,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M65x3,65,3,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M65x2,65,2,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M65x1.5,65,1.5,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M68x6,68,6,0,scv-003;sc-010,verified,sc-010,"Reyher lists this pitch as the coarse pitch (scv-003, p.224); second source sc-010 agrees. listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M68x4,68,4,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M68x3,68,3,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M68x2,68,2,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M68x1.5,68,1.5,0,scv-003;sc-010;sc-011,verified,sc-011,"Reyher lists this fine pitch (in brackets = second choice) (scv-003, p.224); second source sc-011 agrees. fine pitch"
+M70x6,70,6,0,sc-010;sc-011,verified,sc-011,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M70x4,70,4,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M70x3,70,3,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M70x2,70,2,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M70x1.5,70,1.5,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M72x6,72,6,0,sc-010;sc-011,verified,sc-011,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M72x4,72,4,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M72x3,72,3,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M72x2,72,2,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M72x1.5,72,1.5,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M75x4,75,4,0,sc-010;sc-011,verified,sc-011,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M75x3,75,3,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M75x2,75,2,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M75x1.5,75,1.5,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M76x6,76,6,0,sc-010;sc-011,verified,sc-011,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M76x4,76,4,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M76x3,76,3,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M76x2,76,2,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M76x1.5,76,1.5,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M78x2,78,2,0,sc-010,unverified,,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M78x1.5,78,1.5,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M80x6,80,6,0,sc-010;sc-011,verified,sc-011,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M80x4,80,4,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M80x3,80,3,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M80x2,80,2,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M80x1.5,80,1.5,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M82x2,82,2,0,sc-010,unverified,,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M82x1.5,82,1.5,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M85x6,85,6,0,sc-010;sc-011,verified,sc-011,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M85x4,85,4,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M85x3,85,3,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M85x2,85,2,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M90x6,90,6,0,sc-010;sc-011,verified,sc-011,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M90x4,90,4,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M90x3,90,3,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M90x2,90,2,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M95x6,95,6,0,sc-010;sc-011,verified,sc-011,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M95x4,95,4,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M95x3,95,3,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M95x2,95,2,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M100x6,100,6,0,sc-010;sc-011,verified,sc-011,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M100x4,100,4,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M100x3,100,3,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M100x2,100,2,0,sc-010;sc-011,verified,sc-011,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); sc-010 (Modulus Metal) and sc-011 (Engineering ToolBox) agree. fine pitch
+M105x6,105,6,0,sc-010,unverified,,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M105x4,105,4,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M105x3,105,3,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M105x2,105,2,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M110x6,110,6,0,sc-010,unverified,,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M110x4,110,4,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M110x3,110,3,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M110x2,110,2,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M115x6,115,6,0,sc-010,unverified,,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M115x4,115,4,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M115x3,115,3,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M115x2,115,2,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M120x6,120,6,0,sc-010,unverified,,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M120x4,120,4,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M120x3,120,3,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M120x2,120,2,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M125x8,125,8,0,sc-010,unverified,,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M125x6,125,6,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M125x4,125,4,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M125x3,125,3,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M125x2,125,2,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M130x8,130,8,0,sc-010,unverified,,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M130x6,130,6,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M130x4,130,4,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M130x3,130,3,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M130x2,130,2,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M135x6,135,6,0,sc-010,unverified,,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M135x4,135,4,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M135x3,135,3,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M135x2,135,2,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M140x8,140,8,0,sc-010,unverified,,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M140x6,140,6,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M140x4,140,4,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M140x3,140,3,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M140x2,140,2,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M145x6,145,6,0,sc-010,unverified,,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M145x4,145,4,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M145x3,145,3,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M145x2,145,2,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M150x8,150,8,0,sc-010,unverified,,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M150x6,150,6,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M150x4,150,4,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M150x3,150,3,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M150x2,150,2,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M155x6,155,6,0,sc-010,unverified,,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M155x4,155,4,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M155x3,155,3,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M155x2,155,2,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M160x8,160,8,0,sc-010,unverified,,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M160x6,160,6,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M160x4,160,4,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M160x3,160,3,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M165x6,165,6,0,sc-010,unverified,,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M165x4,165,4,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M165x3,165,3,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M170x8,170,8,0,sc-010,unverified,,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M170x6,170,6,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M170x4,170,4,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M170x3,170,3,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M175x6,175,6,0,sc-010,unverified,,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M175x4,175,4,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M175x3,175,3,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M180x8,180,8,0,sc-010,unverified,,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M180x6,180,6,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M180x4,180,4,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M180x3,180,3,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M185x6,185,6,0,sc-010,unverified,,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M185x4,185,4,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M185x3,185,3,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M190x8,190,8,0,sc-010,unverified,,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M190x6,190,6,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M190x4,190,4,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M190x3,190,3,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M195x6,195,6,0,sc-010,unverified,,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M195x4,195,4,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M195x3,195,3,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M200x8,200,8,0,sc-010,unverified,,"Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). listed under 'coarse pitch' in sc-010 (largest pitch of this diameter); diameter is not in the ISO 262 coarse selection M3-M64, so stored as coarse=0"
+M200x6,200,6,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M200x4,200,4,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch
+M200x3,200,3,0,sc-010,unverified,,Diameter not in Reyher table 6 (d>68 or not a preferred diameter); only sc-010 lists it (sc-011 stops at d 100). fine pitch

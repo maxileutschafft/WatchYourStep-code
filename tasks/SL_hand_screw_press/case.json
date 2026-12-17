@@ -1,0 +1,9 @@
+{
+  "id": "SL-02",
+  "slug": "hand_screw_press",
+  "title": "Hand Screw Press",
+  "group": "screw_drives",
+  "difficulty": "simple",
+  "summary": "Bench-mounted hand screw press for pressing bushes and bearings: 30 kN pressing force, 100 mm stroke, hand force at most 300 N on a 200 mm handwheel radius, self-locking. Cast C-frame with a fixed bronze nut in its head; the lead screw turns and moves axially (helical motion) and pushes the ram, guided and secured against turning in the frame, through a rolling thrust bearing; end stop at the retracted end. Thread, nut length and thrust bearing are the agent's design.",
+  "version": "1.0"
+}

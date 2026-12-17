@@ -1,0 +1,162 @@
+[
+ {
+  "id": "CJ-01",
+  "slug": "universal_joint",
+  "title": "Single Universal Joint between Two Supported Shafts",
+  "group": "couplings_joints",
+  "difficulty": "medium",
+  "folder": "CJ_universal_joint"
+ },
+ {
+  "id": "DA-06",
+  "slug": "coaxial_helical_gearbox",
+  "title": "Coaxial Helical Gearbox",
+  "group": "drive_assemblies",
+  "difficulty": "medium",
+  "folder": "DA_coaxial_helical_gearbox"
+ },
+ {
+  "id": "DA-08",
+  "slug": "helical_worm_gearbox",
+  "title": "Helical-Worm Gearbox for a Gate Drive",
+  "group": "drive_assemblies",
+  "difficulty": "medium",
+  "folder": "DA_helical_worm_gearbox"
+ },
+ {
+  "id": "DA-11",
+  "slug": "two_stage_planetary_slewing_drive",
+  "title": "Two-Stage Planetary Slewing Drive",
+  "group": "drive_assemblies",
+  "difficulty": "complex",
+  "folder": "DA_two_stage_planetary_slewing_drive"
+ },
+ {
+  "id": "DA-13",
+  "slug": "two_speed_countershaft_gearbox",
+  "title": "Two-Speed Countershaft Gearbox",
+  "group": "drive_assemblies",
+  "difficulty": "complex",
+  "folder": "DA_two_speed_countershaft_gearbox"
+ },
+ {
+  "id": "DA-14",
+  "slug": "bevel_differential_axle_drive",
+  "title": "Bevel Differential Axle Drive",
+  "group": "drive_assemblies",
+  "difficulty": "complex",
+  "folder": "DA_bevel_differential_axle_drive"
+ },
+ {
+  "id": "FP-01",
+  "slug": "external_gear_pump",
+  "title": "External Gear Pump for a Hydraulic Power Unit",
+  "group": "fluid_power",
+  "difficulty": "medium",
+  "folder": "FP_external_gear_pump"
+ },
+ {
+  "id": "FP-02",
+  "slug": "hydraulic_cylinder",
+  "title": "Hydraulic Cylinder",
+  "group": "fluid_power",
+  "difficulty": "medium",
+  "folder": "FP_hydraulic_cylinder"
+ },
+ {
+  "id": "HF-02",
+  "slug": "bottom_hook_block",
+  "title": "Bottom Hook Block with Load Hook",
+  "group": "hoisting_conveying",
+  "difficulty": "medium",
+  "folder": "HF_bottom_hook_block"
+ },
+ {
+  "id": "HF-04",
+  "slug": "jib_crane_slewing",
+  "title": "Slewing Bearing of a Pillar Jib Crane",
+  "group": "hoisting_conveying",
+  "difficulty": "medium",
+  "folder": "HF_jib_crane_slewing"
+ },
+ {
+  "id": "HF-05",
+  "slug": "hand_winch_ratchet",
+  "title": "Hand Rope Winch with Ratchet",
+  "group": "hoisting_conveying",
+  "difficulty": "medium",
+  "folder": "HF_hand_winch_ratchet"
+ },
+ {
+  "id": "LA-05",
+  "slug": "crane_wheel",
+  "title": "Crane Travel Wheel in an End Carriage",
+  "group": "bearing_arrangements",
+  "difficulty": "medium",
+  "folder": "LA_crane_wheel"
+ },
+ {
+  "id": "LA-06",
+  "slug": "agitator_bearing_lantern",
+  "title": "Agitator Shaft with Bearing Lantern",
+  "group": "bearing_arrangements",
+  "difficulty": "complex",
+  "folder": "LA_agitator_bearing_lantern"
+ },
+ {
+  "id": "LA-07",
+  "slug": "spindle_head",
+  "title": "Machine-Tool Spindle Head",
+  "group": "bearing_arrangements",
+  "difficulty": "complex",
+  "folder": "LA_spindle_head"
+ },
+ {
+  "id": "PM-01",
+  "slug": "twin_shaft_shredder",
+  "title": "Twin-Shaft Shredder",
+  "group": "process_machines",
+  "difficulty": "complex",
+  "folder": "PM_twin_shaft_shredder"
+ },
+ {
+  "id": "RO-01",
+  "slug": "parallel_gripper",
+  "title": "Electric Parallel Gripper",
+  "group": "robotics",
+  "difficulty": "medium",
+  "folder": "RO_parallel_gripper"
+ },
+ {
+  "id": "SL-01",
+  "slug": "machine_vise",
+  "title": "Machine Vise",
+  "group": "screw_drives",
+  "difficulty": "simple",
+  "folder": "SL_machine_vise"
+ },
+ {
+  "id": "SL-02",
+  "slug": "hand_screw_press",
+  "title": "Hand Screw Press",
+  "group": "screw_drives",
+  "difficulty": "simple",
+  "folder": "SL_hand_screw_press"
+ },
+ {
+  "id": "SL-05",
+  "slug": "linear_axis",
+  "title": "Linear Axis with Lead Screw",
+  "group": "screw_drives",
+  "difficulty": "complex",
+  "folder": "SL_linear_axis"
+ },
+ {
+  "id": "TD-01",
+  "slug": "toothed_belt_drive",
+  "title": "Toothed Belt Drive of a Fan",
+  "group": "traction_drives",
+  "difficulty": "medium",
+  "folder": "TD_toothed_belt_drive"
+ }
+]

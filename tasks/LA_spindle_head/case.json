@@ -1,0 +1,9 @@
+{
+  "id": "LA-07",
+  "slug": "spindle_head",
+  "title": "Machine-Tool Spindle Head",
+  "group": "bearing_arrangements",
+  "difficulty": "complex",
+  "summary": "Spindle head of a milling and drilling machine: a horizontal main spindle with an SK40 7:24 taper bore in its nose turns at 1500 1/min in a cast, foot-mounted spindle housing with a front and a rear cover and is driven by a belt pulley on its rear end. Load cases: milling (radial 3 kN in any direction and axial 2 kN either way at the nose) and drilling (axial 5 kN pushing the spindle in), each with a 1.5 kN belt pull; L_h10 = 20 000 h. Functions: play-free with adjustable preload, axial location at the nose so that the spindle grows to the rear, both exits sealed, grease, pulley removable. Bearings and arrangement details are the agent's choice.",
+  "version": "1.0"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "FP-02",
+  "slug": "hydraulic_cylinder",
+  "title": "Hydraulic Cylinder",
+  "group": "fluid_power",
+  "difficulty": "medium",
+  "summary": "Double-acting single-rod hydraulic cylinder for 160 bar, bore 50 mm, stroke 400 mm, pinned between a fixed eye on the cap end and a rod eye (650 mm retracted, 1050 mm extended). Push at least 30 kN, pull at least 15 kN: the agent chooses the rod and proves buckling (Euler case 2, S_K >= 3.5), the tube wall and the joints for the test pressure. Piston with seal and guide rings held on the rod both ways (nut secured against loosening), head with rod guide bush, rod seal and wiper serviceable without separating cap and tube, head and cap joined detachably (tie rods, flanges or threads), ports G 1/2 on both ends, mechanical end stops at both stroke ends.",
+  "version": "1.0"
+}

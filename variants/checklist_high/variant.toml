@@ -1,0 +1,10 @@
+# base_high plus how the design is judged, in words (design_checks.md), right
+# after the task.
+description = "Role and research line plus the design checks in words, effort high"
+
+[prompt]
+prepend    = "harness/role_research"
+after_task = "harness/design_checks"
+
+[model]
+effort = "high"

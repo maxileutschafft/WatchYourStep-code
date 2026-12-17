@@ -1,0 +1,57 @@
+# WatchYourSTEP harness configuration.
+
+[model]
+name   = "claude-opus-5-5"   # bare name or OpenCode's provider/model; claude-*/gpt-* get anthropic/ / openai/ on OpenCode
+effort = "medium"            # default effort when the variant sets none: low | medium | high
+
+[harness]
+agent = "opencode"           # the agent CLI: opencode | claude | codex (--harness overrides; wys/agent.py)
+# The harness (wys/run.py): the agent CLI with a workspace, a sandboxed
+# shell with build123d and the fab helpers, and `view`. One call; when it
+# ends, handin/assembly.step as it stands is the hand-in. No rules, checks or
+# nudges on top - only the tools.
+image_size            = "1000x750" # `view` images and the hand-in's standard views, px
+timeout_seconds       = 14400 # the whole agent call (a safety stop, not a budget)
+web_access            = true  # WebSearch/WebFetch
+shell_timeout_seconds = 1800  # per `run` command (a whole build script runs in one); also the base of its CPU-time limit
+
+[codex_prices."gpt-6-astra"]
+# USD per million tokens, OpenAI API standard tier. Codex runs on a ChatGPT subscription; this
+# only converts its token counts into the API price, as claude -p's total_cost_usd does.
+input            = 10.0
+cached_input     = 1.0
+cache_write      = 12.5
+output           = 50.0
+long_context     = 272000
+long_input_factor  = 2.0
+long_output_factor = 1.5
+
+[isolation]
+# What a run's agent can see besides its task (wys/isolation.py). Paths: ~ is expanded,
+# relative paths are taken from the repo root.
+runs_root        = "~/wys/runs"     # run dirs OUTSIDE every git repo and CLAUDE.md ($WYS_RUNS overrides)
+envs_root        = "~/wys/envs"     # the agent's `run` environments (python -m wys.variants build-env cad-2026-11)
+# claude_bin     = "~/wys/cli/claude"      # a pinned Claude Code copy (default: `claude` on PATH)
+# claude_config_dir = "~/wys/claude-home"  # a separate Claude login (default: the CLI's own login)
+opencode_bin     = "opencode"              # OpenCode CLI, the default harness (a path, or a name on PATH; npm i -g opencode-ai@1.19.5)
+opencode_home    = "~/wys/opencode-home"   # isolated HOME/XDG folders: only the provider logins (python -m wys.opencode_runner login)
+opencode_models  = "~/wys/opencode-models.json"  # the pinned models.dev list, no live fetch (python -m wys.opencode_runner pin-models, once)
+codex_bin        = "codex"                 # Codex CLI for --harness codex (a path, or a name on PATH)
+codex_home       = "~/wys/codex-home"      # isolated CODEX_HOME: only the ChatGPT login (CODEX_HOME=... codex login)
+codex_catalog    = "~/wys/codex-models.json"  # pinned model list without sub-agents/patch tool (python -m wys.codex_runner pin-catalog)
+log_api_requests = true     # raw model requests: scanned for leaked context, the first one kept
+
+[opencode_limits]
+# Token limits OpenCode works with per model (it compacts before the context fills), where models.dev
+# differs from what the run should get: gpt-6-astra gets Codex's window on the ChatGPT subscription.
+"openai/gpt-6-astra" = { context = 272000, input = 272000, output = 128000 }
+
+[opencode_effort]
+# The model's own effort level for a run's effort, where the names differ (OpenCode --variant):
+# high is the middle level of these models, the counterpart of medium for Claude and GPT.
+"deepseek/deepseek-flash" = { medium = "high" }
+"openrouter/moonshotai/kimi-k3.1-pro" = { medium = "high" }
+
+[opencode_options]
+# Per-model request options: top_p goes to the agent, every other key into the model's request body.
+"openrouter/moonshotai/kimi-k3.1-pro" = { top_p = 0.95 }

@@ -1,0 +1,59 @@
+designation,standard,maker,d_bore,d1_ring,d2_tabs,B_thickness,b_tab,f_tab,M_tab,f1_groove,mass_kg,sources,status,checked_against,notes
+MB 0,DIN 5406,SKF,10,13.5,21,1,,3,8.5,,0.001,km-002;km-003,verified,kmv-001,"Mapping: SKF d -> d_bore, d1 -> d1_ring, d2 -> d2_tabs, B -> B_thickness, f -> f_tab, M -> M_tab; mass in kg. SKF gives no outer tab width b and no shaft keyway dimensions, so b_tab and f1_groove stay empty. Dimension standard ISO 2982-2 (SKF p. 1098); rows 'MB n A' are SKF's thicker variant of the same washer. Timken kmv-004 lists d1 = 13 (rounded), SKF 13.5 (also kmv-001, kmv-003, kmv-006); SKF stands. Also compared: kmv-002, kmv-003, kmv-004, kmv-006."
+MB 1,DIN 5406,SKF,12,17,25,1,,3,10.5,,0.002,km-002;km-003,verified,kmv-001,"Also compared: kmv-002, kmv-003, kmv-004, kmv-006."
+MB 1 A,DIN 5406,SKF,12,17,25,1.2,,3,10.5,,0.0025,km-002;km-003,unverified,,"Thicker variant A (SKF). Transcription against SKF checked; thickness/mass of the A variant have no second source (d1, d2, f, M equal the verified base washer)."
+MB 2,DIN 5406,SKF,15,21,28,1,,4,13.5,,0.003,km-002;km-003,verified,kmv-001,"Also compared: kmv-002, kmv-003, kmv-004, kmv-006, kmv-008."
+MB 2 A,DIN 5406,SKF,15,21,28,1.2,,4,13.5,,0.0035,km-002;km-003,unverified,,"Thicker variant A (SKF). Transcription against SKF checked; thickness/mass of the A variant have no second source (d1, d2, f, M equal the verified base washer)."
+MB 3,DIN 5406,SKF,17,24,32,1,,4,15.5,,0.003,km-002;km-003,verified,kmv-001,"Also compared: kmv-002, kmv-003, kmv-004, kmv-006."
+MB 3 A,DIN 5406,SKF,17,24,32,1.2,,4,15.5,,0.0035,km-002;km-003,unverified,,"Thicker variant A (SKF). Transcription against SKF checked; thickness/mass of the A variant have no second source (d1, d2, f, M equal the verified base washer)."
+MB 4,DIN 5406,SKF,20,26,36,1,,4,18.5,,0.004,km-002;km-003,verified,kmv-001,"Also compared: kmv-002, kmv-003, kmv-004, kmv-006."
+MB 4 A,DIN 5406,SKF,20,26,36,1.2,,4,18.5,,0.005,km-002;km-003,unverified,,"Thicker variant A (SKF). Transcription against SKF checked; thickness/mass of the A variant have no second source (d1, d2, f, M equal the verified base washer)."
+MB 5,DIN 5406,SKF,25,32,42,1.25,,5,23,,0.006,km-002;km-003,verified,kmv-001,"Also compared: kmv-002, kmv-003, kmv-004, kmv-006."
+MB 5 A,DIN 5406,SKF,25,32,42,1.8,,5,23,,0.0085,km-002;km-003,unverified,,"Thicker variant A (SKF). Transcription against SKF checked; thickness/mass of the A variant have no second source (d1, d2, f, M equal the verified base washer)."
+MB 6,DIN 5406,SKF,30,38,49,1.25,,5,27.5,,0.008,km-002;km-003,verified,kmv-001,"Also compared: kmv-002, kmv-003, kmv-004, kmv-006, kmv-008."
+MB 6 A,DIN 5406,SKF,30,38,49,1.8,,5,27.5,,0.011,km-002;km-003,unverified,,"Thicker variant A (SKF). Transcription against SKF checked; thickness/mass of the A variant have no second source (d1, d2, f, M equal the verified base washer)."
+MB 7,DIN 5406,SKF,35,44,57,1.25,,6,32.5,,0.011,km-002;km-003,verified,kmv-001,"Also compared: kmv-002, kmv-003, kmv-004, kmv-006, kmv-008."
+MB 7 A,DIN 5406,SKF,35,44,57,1.8,,6,32.5,,0.016,km-002;km-003,unverified,,"Thicker variant A (SKF). Transcription against SKF checked; thickness/mass of the A variant have no second source (d1, d2, f, M equal the verified base washer)."
+MB 8,DIN 5406,SKF,40,50,62,1.25,,6,37.5,,0.013,km-002;km-003,verified,kmv-001,"Also compared: kmv-002, kmv-003, kmv-004, kmv-006."
+MB 8 A,DIN 5406,SKF,40,50,62,1.8,,6,37.5,,0.018,km-002;km-003,verified,kmv-009,"Thicker variant A (SKF). Retailer listing kmv-009 gives 40x62, thickness 1.8 (title) = SKF; d1, d2, f, M equal the base washer (verified)."
+MB 9,DIN 5406,SKF,45,56,69,1.25,,6,42.5,,0.015,km-002;km-003,verified,kmv-001,"Also compared: kmv-002, kmv-003, kmv-004, kmv-006."
+MB 9 A,DIN 5406,SKF,45,56,69,1.8,,6,42.5,,0.021,km-002;km-003,unverified,,"Thicker variant A (SKF). Transcription against SKF checked; thickness/mass of the A variant have no second source (d1, d2, f, M equal the verified base washer)."
+MB 10,DIN 5406,SKF,50,61,74,1.25,,6,47.5,,0.016,km-002;km-003,verified,kmv-001,"Also compared: kmv-002, kmv-003, kmv-004, kmv-006."
+MB 10 A,DIN 5406,SKF,50,61,74,1.8,,6,47.5,,0.023,km-002;km-003,unverified,,"Thicker variant A (SKF). Transcription against SKF checked; thickness/mass of the A variant have no second source (d1, d2, f, M equal the verified base washer)."
+MB 11,DIN 5406,SKF,55,67,81,1.5,,8,52.5,,0.022,km-002;km-003,verified,kmv-001,"Midland kmv-001 lists thickness 1.25; SKF 1.5 = kmv-002, kmv-003 (and DIN 5406 value 1.5); SKF stands. Also compared: kmv-002, kmv-003, kmv-004."
+MB 11 A,DIN 5406,SKF,55,67,81,2.5,,8,52.5,,0.037,km-002;km-003,unverified,,"Thicker variant A (SKF). Transcription against SKF checked; thickness/mass of the A variant have no second source (d1, d2, f, M equal the verified base washer)."
+MB 12,DIN 5406,SKF,60,73,86,1.5,,8,57.5,,0.024,km-002;km-003,verified,kmv-001,"Also compared: kmv-002, kmv-003, kmv-004."
+MB 12 A,DIN 5406,SKF,60,73,86,2.5,,8,57.5,,0.04,km-002;km-003,unverified,,"Thicker variant A (SKF). Transcription against SKF checked; thickness/mass of the A variant have no second source (d1, d2, f, M equal the verified base washer)."
+MB 13,DIN 5406,SKF,65,79,92,1.5,,8,62.5,,0.03,km-002;km-003,verified,kmv-001,"Also compared: kmv-002, kmv-003, kmv-004."
+MB 13 A,DIN 5406,SKF,65,79,92,2.5,,8,62.5,,0.05,km-002;km-003,unverified,,"Thicker variant A (SKF). Transcription against SKF checked; thickness/mass of the A variant have no second source (d1, d2, f, M equal the verified base washer)."
+MB 14,DIN 5406,SKF,70,85,98,1.5,,8,66.5,,0.032,km-002;km-003,verified,kmv-001,"Also compared: kmv-002, kmv-003, kmv-004."
+MB 14 A,DIN 5406,SKF,70,85,98,2.5,,8,66.5,,0.053,km-002;km-003,unverified,,"Thicker variant A (SKF). Transcription against SKF checked; thickness/mass of the A variant have no second source (d1, d2, f, M equal the verified base washer)."
+MB 15,DIN 5406,SKF,75,90,104,1.5,,8,71.5,,0.035,km-002;km-003,verified,kmv-001,"Also compared: kmv-002, kmv-003, kmv-004."
+MB 15 A,DIN 5406,SKF,75,90,104,2.5,,8,71.5,,0.058,km-002;km-003,unverified,,"Thicker variant A (SKF). Transcription against SKF checked; thickness/mass of the A variant have no second source (d1, d2, f, M equal the verified base washer)."
+MB 16,DIN 5406,SKF,80,95,112,1.75,,10,76.5,,0.046,km-002;km-003,verified,kmv-001,"Also compared: kmv-002, kmv-003, kmv-004, kmv-008."
+MB 16 A,DIN 5406,SKF,80,95,112,2.5,,10,76.5,,0.066,km-002;km-003,unverified,,"Thicker variant A (SKF). Transcription against SKF checked; thickness/mass of the A variant have no second source (d1, d2, f, M equal the verified base washer)."
+MB 17,DIN 5406,SKF,85,102,119,1.75,,10,81.5,,0.053,km-002;km-003,verified,kmv-001,"Also compared: kmv-002, kmv-003, kmv-004."
+MB 17 A,DIN 5406,SKF,85,102,119,2.5,,10,81.5,,0.076,km-002;km-003,unverified,,"Thicker variant A (SKF). Transcription against SKF checked; thickness/mass of the A variant have no second source (d1, d2, f, M equal the verified base washer)."
+MB 18,DIN 5406,SKF,90,108,126,1.75,,10,86.5,,0.061,km-002;km-003,verified,kmv-001,"Also compared: kmv-002, kmv-003, kmv-004."
+MB 18 A,DIN 5406,SKF,90,108,126,2.5,,10,86.5,,0.087,km-002;km-003,unverified,,"Thicker variant A (SKF). Transcription against SKF checked; thickness/mass of the A variant have no second source (d1, d2, f, M equal the verified base washer)."
+MB 19,DIN 5406,SKF,95,113,133,1.75,,10,91.5,,0.066,km-002;km-003,verified,kmv-001,"Also compared: kmv-002, kmv-003, kmv-004."
+MB 19 A,DIN 5406,SKF,95,113,133,2.5,,10,91.5,,0.094,km-002;km-003,unverified,,"Thicker variant A (SKF). Transcription against SKF checked; thickness/mass of the A variant have no second source (d1, d2, f, M equal the verified base washer)."
+MB 20,DIN 5406,SKF,100,120,142,1.75,,12,96.5,,0.077,km-002;km-003,verified,kmv-001,"Also compared: kmv-002, kmv-003, kmv-004."
+MB 20 A,DIN 5406,SKF,100,120,142,2.5,,12,96.5,,0.11,km-002;km-003,unverified,,"Thicker variant A (SKF). Transcription against SKF checked; thickness/mass of the A variant have no second source (d1, d2, f, M equal the verified base washer)."
+MB 21,DIN 5406,SKF,105,126,145,1.75,,12,100.5,,0.083,km-002;km-003,verified,kmv-001,"Midland kmv-001 lists M = 101 (rounded), SKF 100.5 = kmv-004. Also compared: kmv-002, kmv-004."
+MB 22,DIN 5406,SKF,110,133,154,1.75,,12,105.5,,0.091,km-002;km-003,verified,kmv-001,"Midland kmv-001 lists M = 106 (rounded), SKF 105.5 = kmv-004. Also compared: kmv-002, kmv-004."
+MB 23,DIN 5406,SKF,115,137,159,2,,12,110.5,,0.11,km-002;km-003,verified,kmv-001,"Midland kmv-001 lists M = 111 (rounded), SKF 110.5 = kmv-004. Also compared: kmv-002, kmv-004."
+MB 24,DIN 5406,SKF,120,138,164,2,,14,115,,0.11,km-002;km-003,verified,kmv-001,"Also compared: kmv-002, kmv-004, kmv-007."
+MB 25,DIN 5406,SKF,125,148,170,2,,14,120,,0.12,km-002;km-003,verified,kmv-001,Also compared: kmv-002.
+MB 26,DIN 5406,SKF,130,149,175,2,,14,125,,0.12,km-002;km-003,verified,kmv-001,Also compared: kmv-002.
+MB 27,DIN 5406,SKF,135,160,185,2,,14,130,,0.14,km-002;km-003,verified,kmv-001,Also compared: kmv-002.
+MB 28,DIN 5406,SKF,140,160,192,2,,16,135,,0.14,km-002;km-003,verified,kmv-001,Also compared: kmv-002.
+MB 29,DIN 5406,SKF,145,172,202,2,,16,140,,0.17,km-002;km-003,verified,kmv-001,Also compared: kmv-002.
+MB 30,DIN 5406,SKF,150,171,205,2,,16,145,,0.18,km-002;km-003,verified,kmv-001,Also compared: kmv-002.
+MB 31,DIN 5406,SKF,155,182,212,2.5,,16,147.5,,0.2,km-002;km-003,verified,kmv-001,"Midland kmv-001 lists M = 148 (rounded), SKF 147.5; only Midland lists M for this size. Also compared: kmv-002."
+MB 32,DIN 5406,SKF,160,182,217,2.5,,18,154,,0.22,km-002;km-003,verified,kmv-001,Also compared: kmv-002.
+MB 33,DIN 5406,SKF,165,193,222,2.5,,18,157.5,,0.24,km-002;km-003,verified,kmv-001,"Midland kmv-001 lists M = 158 (rounded), SKF 157.5; only Midland lists M for this size. Also compared: kmv-002."
+MB 34,DIN 5406,SKF,170,193,232,2.5,,18,164,,0.24,km-002;km-003,verified,kmv-001,Also compared: kmv-002.
+MB 36,DIN 5406,SKF,180,203,242,2.5,,20,174,,0.26,km-002;km-003,verified,kmv-001,Also compared: kmv-002.
+MB 38,DIN 5406,SKF,190,214,252,2.5,,20,184,,0.26,km-002;km-003,verified,kmv-001,Also compared: kmv-002.
+MB 40,DIN 5406,SKF,200,226,262,2.5,,20,194,,0.28,km-002;km-003,verified,kmv-001,Also compared: kmv-002.

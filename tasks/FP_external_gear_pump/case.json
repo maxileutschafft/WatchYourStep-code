@@ -1,0 +1,9 @@
+{
+  "id": "FP-01",
+  "slug": "external_gear_pump",
+  "title": "External Gear Pump for a Hydraulic Power Unit",
+  "group": "fluid_power",
+  "difficulty": "medium",
+  "summary": "External gear pump, 17.9 cm³/rev at 1450 1/min and 180 bar, driven by an electric motor through a keyed shaft end. Two equal spur gears (z 14, m 3, positive profile shift x = 0.385, working centre distance 44 mm, given) on a drive shaft and a driven shaft run in plain bushings or needle bearings (the agent's choice) in a layered cast-iron housing: a center body with the gear chamber and the suction and pressure ports between a front cover (mounting flange with centring spigot, radial shaft seal) and a rear cover, located by dowel pins and clamped by through bolts. The pump must be assemblable, the bushings exchangeable, the shaft seal drained to the suction side; ports, flange and shaft end are given interfaces.",
+  "version": "1.0"
+}

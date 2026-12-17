@@ -1,0 +1,9 @@
+{
+  "id": "DA-08",
+  "slug": "helical_worm_gearbox",
+  "title": "Helical-Worm Gearbox for a Gate Drive",
+  "group": "drive_assemblies",
+  "difficulty": "medium",
+  "summary": "Two-stage helical-worm gearbox for a slow sliding-gate drive (1.1 kW, i = 88.4): an integral helical pinion drives a gear on the worm shaft, and a single-start worm below the wheel drives the output shaft at right angles. The worm stage is self-locking at standstill, the drive runs in both directions so the large worm axial force reverses, and the housing is foot-mounted.",
+  "version": "1.0"
+}

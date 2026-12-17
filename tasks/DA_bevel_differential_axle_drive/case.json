@@ -1,0 +1,9 @@
+{
+  "id": "DA-14",
+  "slug": "bevel_differential_axle_drive",
+  "title": "Bevel Differential Axle Drive",
+  "group": "drive_assemblies",
+  "difficulty": "complex",
+  "summary": "Frame-mounted axle drive of a utility vehicle: an overhung spiral bevel pinion on a preloaded tapered pair in O arrangement drives a crown wheel bolted to a one-piece differential case on an adjusted tapered pair. An open bevel differential with two pinions on a cross pin splits the torque to two splined half-shafts that leave the housing left and right; the differential gears are rated statically for the stall torque.",
+  "version": "1.0"
+}

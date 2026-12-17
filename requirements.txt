@@ -1,0 +1,7 @@
+# Host-side environment (.venv): the harness driver, its MCP server, the geometric
+# queries and the `view` renderer. The agent's sandboxed `run` gets its own
+# environment: envs/cad-2026-11/requirements.lock (python -m wys.variants build-env cad-2026-11).
+mcp==1.30.0
+cadquery-ocp==7.9.3.1.1
+vtk==9.6.2
+numpy==2.4.6

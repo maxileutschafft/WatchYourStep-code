@@ -1,0 +1,9 @@
+{
+  "id": "SL-05",
+  "slug": "linear_axis",
+  "title": "Linear Axis with Lead Screw",
+  "group": "screw_drives",
+  "difficulty": "complex",
+  "summary": "Motor-driven linear axis for a handling gantry: 1.5 kN thrust in both directions at 50 mm/s, 300 mm stroke, L_h10 = 10 000 h. Lead screw with a fixed bearing at the motor end and a floating bearing, bronze flange nut bolted to a carriage that slides in plain bushes on two Ø20 guide shafts, end-stop buffers at both stroke ends, machined base plate; not self-locking (motor brake). Thread, nut length, bearings, bushes and blocks are the agent's design.",
+  "version": "1.0"
+}

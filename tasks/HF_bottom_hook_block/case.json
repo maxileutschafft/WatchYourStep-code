@@ -1,0 +1,9 @@
+{
+  "id": "HF-02",
+  "slug": "bottom_hook_block",
+  "title": "Bottom Hook Block with Load Hook",
+  "group": "hoisting_conveying",
+  "difficulty": "medium",
+  "summary": "Bottom hook block of a crane hoist for 50 kN in four rope strands: two cast rope sheaves (Ø250) turn independently on a common stationary axle held in two side plates bolted together by spacer bolts (the frame); below them a crosshead pivots in the side plates; the load hook (M36 shank) hangs in the crosshead on a thrust bearing under the hook nut, secured against turning, and turns under load. Load cases: rated load 50 kN at the hook bowl (sheave bearings L_h10 >= 3200 h at 20 1/min, hook bearing s0 >= 1.5) and the unloaded block (hook held by its nut, sheaves held on the axle). Bearings are the agent's choice.",
+  "version": "1.0"
+}

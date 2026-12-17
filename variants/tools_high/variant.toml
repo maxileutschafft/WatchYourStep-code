@@ -1,0 +1,12 @@
+# base_high plus the six geometric queries (geoquery/, docs/geoquery.md) on
+# the hand-in: facts of the geometry only, no verdicts. Not told how the
+# design is judged.
+description = "Role and research line plus the six geometric queries, effort high"
+
+tools = ["contacts", "move_test", "removal_directions", "tool_access", "interference", "measure"]
+
+[prompt]
+prepend = "harness/role_research"
+
+[model]
+effort = "high"

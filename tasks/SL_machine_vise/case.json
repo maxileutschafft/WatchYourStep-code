@@ -1,0 +1,9 @@
+{
+  "id": "SL-01",
+  "slug": "machine_vise",
+  "title": "Machine Vise",
+  "group": "screw_drives",
+  "difficulty": "simple",
+  "summary": "Hand-operated machine vise for a milling machine: 125 mm jaws, 0-125 mm opening, clamping force 20 kN at a crank of 200 mm radius with at most 250 N hand force, self-locking. Cast base with fixed jaw and guideway, cast movable jaw held down by two strips, lead screw below the jaws located axially in the base's rear wall by thrust bearings, bronze nut in the movable jaw. Thread, nut length and bearings are the agent's choice.",
+  "version": "1.0"
+}
